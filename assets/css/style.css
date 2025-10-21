@@ -1,0 +1,55 @@
+
+header{
+    background-color: rgb(175, 175, 175);
+   padding: 15px;
+}
+.logo{
+    width: 200px; 
+}
+.curso{
+    width: 500px;
+ border-radius: 10px;
+}
+.cabeçalho{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    justify-items: center;
+   
+}
+.nav-button{
+    justify-content: space-between;
+}
+.nav-button{
+    width: 150px; 
+    padding: 5px;
+    border: none;
+    background-color: rgb(1, 77, 139);
+    color: aliceblue;
+}
+.container{
+    display: flex;
+    gap: 10px;
+    background-color: rgb(99, 99, 99);
+    padding: 20px;
+    border-radius: 10px;margin: 10px;
+}
+.curso-pani{
+width: 500px;
+border-radius: 10px;
+}
+.curso-cos{
+width: 500px;
+border-radius: 10px;
+}
+ul{
+    list-style: 
+    none;
+}
+li{
+    background-color: rgb(157, 187, 177);
+    padding: 5px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    border-radius: 50px;
+}
